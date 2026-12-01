@@ -85,14 +85,4 @@ pe.edu.upeu.InventarioBackend
 Códigos: `201` al crear, `200` al consultar/actualizar, `204` al eliminar, `400` con `validationErrors`, `404` recurso o referencia inexistente,
 `409` regla violada, `500` genérico sin traza.
 
-## Trabajo con Git (sección 5 del examen)
 
-Ramas: `main` (solo fusiones), `develop` (integración), `feature/<funcionalidad>-corzo`, `fix/<descripcion>-corzo`
-y, durante el examen, `sc-<letra>-corzo` creada desde `develop` con al menos tres commits.
-Mensajes en español, en presente, con prefijo `feat | fix | refactor | test | docs`.
-Cierre de la unidad: `develop` → `main` con `--no-ff` y etiqueta `v1.0-unidad1`.
-
-## Solicitud de cambio (Parte II)
-
-El docente asigna la solicitud (SC-A a SC-D) durante el examen. Se desarrolla en la rama `sc-<letra>-corzo`,
-tocando pocas capas: repositorio y servicio para la lógica, DTO y controlador solo para el contrato.
